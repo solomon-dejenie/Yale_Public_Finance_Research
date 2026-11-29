@@ -221,3 +221,15 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Yale research project: generated local data and temporary outputs
+outputs/wdi_ssa_raw_panel.csv
+outputs/logs/
+data/raw/*
+!data/raw/.gitkeep
+data/processed/*
+!data/processed/.gitkeep
+
+# Local Python environments and temporary files
+*.log
+.DS_Store

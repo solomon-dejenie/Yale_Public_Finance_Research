@@ -1,0 +1,32 @@
+{
+    "project": "Public Debt and Private-Sector Credit in Sub-Saharan Africa",
+    "researcher": "Solomon Dejenie",
+    "research_area": "Public Finance and Financial Regulation",
+    "period": {
+        "start": 2000,
+        "end": 2023
+    },
+    "geographic_coverage": "Sub-Saharan Africa",
+    "source": "World Bank World Development Indicators",
+    "indicator_codes": {
+        "private_credit_gdp": "FS.AST.PRVT.GD.ZS",
+        "central_gov_debt_gdp": "GC.DOD.TOTL.GD.ZS",
+        "interest_payments_revenue": "GC.XPN.INTP.RV.ZS",
+        "gdp_growth": "NY.GDP.MKTP.KD.ZG",
+        "inflation": "FP.CPI.TOTL.ZG",
+        "tax_revenue_gdp": "GC.TAX.TOTL.GD.ZS"
+    },
+    "n_observations": 1152,
+    "n_countries": 48,
+    "n_years": 24,
+    "estimation_method": "Two-way fixed-effects OLS",
+    "standard_errors": "Country-clustered",
+    "independent_verification": "numpy.linalg.lstsq",
+    "limitations": [
+        "Uneven indicator coverage",
+        "Model-specific complete-case samples",
+        "Potential endogeneity and reverse causality",
+        "Cluster-robust inference may be unreliable with few country clusters",
+        "Numerical verification does not establish causal validity"
+    ]
+}

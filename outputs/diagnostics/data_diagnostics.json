@@ -1,0 +1,25 @@
+{
+    "project": "Public Debt and Private-Sector Credit in Sub-Saharan Africa",
+    "start_year": 2000,
+    "end_year": 2023,
+    "n_rows": 1152,
+    "n_countries": 48,
+    "n_years": 24,
+    "n_duplicate_country_years": 0,
+    "indicator_coverage_percent": {
+        "private_credit_gdp": 88.02,
+        "central_gov_debt_gdp": 11.63,
+        "interest_payments_revenue": 48.96,
+        "gdp_growth": 97.48,
+        "inflation": 91.06,
+        "tax_revenue_gdp": 49.74
+    },
+    "missing_observations": {
+        "private_credit_gdp": 138,
+        "central_gov_debt_gdp": 1018,
+        "interest_payments_revenue": 588,
+        "gdp_growth": 29,
+        "inflation": 103,
+        "tax_revenue_gdp": 579
+    }
+}

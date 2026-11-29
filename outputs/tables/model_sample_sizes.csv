@@ -1,0 +1,4 @@
+model,n_observations,n_countries,n_years
+Model_A_Debt,114,13,24
+Model_B_Interest,492,34,24
+Model_C_Combined,114,13,24
