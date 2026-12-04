@@ -1,211 +1,306 @@
-# Yale_Public_Finance_Research
-Reproducible panel-econometric research on public debt, government interest burdens, and private-sector credit in Sub-Saharan Africa (2000–2023).
 
-# Public Debt, Government Interest Burdens, and Private-Sector Credit in Sub-Saharan Africa
+# Public Debt and Private-Sector Credit in Sub-Saharan Africa
 
-**A Reproducible Panel-Econometric Research Project | 2000–2023**
+## Yale Pre-Doctoral Fellowship Research Portfolio
+### Research Area: Public Finance and Financial Regulation
 
-- **Research Area:** Public Finance and Financial Regulation
-- **Researcher:** Solomon Dejenie
-- **Status:** Independent academic research and coding sample
-- **Data Source:** World Bank — World Development Indicators (WDI)
+**Author:** Solomon Dejenie  
+**Research Period:** 2000–2023  
+**Geographic Coverage:** Sub-Saharan Africa  
+**Research Methods:** Panel Data Econometrics, Two-Way Fixed Effects, Robustness Analysis  
+**Programming:** Python, Pandas, NumPy, Statsmodels, Matplotlib, Jupyter Notebook
 
 ---
 
-## 1. Project Overview
+## 1. Research Overview
 
-This project investigates the relationship between public-sector debt, government interest-payment burdens, and domestic private-sector credit in Sub-Saharan Africa over the period 2000–2023.
+This independent empirical research project investigates the relationship between public debt, government interest-payment burdens, and private-sector credit in Sub-Saharan African economies.
 
-The research examines whether fiscal conditions are associated with private-sector credit availability while accounting for country-specific characteristics and common macroeconomic shocks.
+The study examines how public-sector borrowing and debt-servicing obligations are associated with domestic private-sector credit, an important indicator of financial development and economic activity.
 
-Using country-year panel data from the World Bank's World Development Indicators (WDI), the study applies two-way fixed-effects (TWFE) econometric models, country-clustered standard errors, and independent numerical verification of regression coefficients.
+Using country-year panel data and applied econometric techniques, the project develops an empirical framework for examining the relationship between fiscal conditions and private-sector financial development.
 
-The project emphasizes transparent empirical methods, reproducible Python programming, and careful interpretation of econometric evidence.
+The research demonstrates my interests and practical capabilities in:
+
+- Public Finance and Financial Regulation.
+- Development Economics.
+- Applied Econometrics and Panel Data Analysis.
+- Financial Development and Credit Markets.
+- Python-Based Empirical Research.
+- Reproducible Statistical Computing.
+
+This portfolio was developed to demonstrate my preparation for pre-doctoral research opportunities and academic research collaboration.
 
 ---
 
 ## 2. Research Questions
 
-1. Is higher central-government debt associated with lower domestic private-sector credit?
-2. Are government interest-payment burdens associated with private-sector credit?
-3. Do the estimated relationships remain robust across alternative model specifications?
-4. How do missing observations and differences in country coverage affect empirical results?
+The empirical analysis is guided by four principal questions:
+
+1. What is the relationship between public debt and private-sector credit in Sub-Saharan African economies?
+2. How is the government interest-payment burden associated with private-sector credit?
+3. Do the estimated relationships change when public debt and interest-payment burdens are examined jointly?
+4. How robust are the findings across alternative specifications and estimation samples?
+
+The research investigates these relationships empirically without presuming that public borrowing necessarily crowds out private-sector lending.
 
 ---
 
-## 3. Data and Variables
+## 3. Research Data
 
-- **Source:** World Bank — World Development Indicators (WDI)
-- **Period:** 2000–2023
-- **Geographic coverage:** Sub-Saharan Africa
-- **Unit of analysis:** Country-year observations
+The project uses economic and financial indicators from the World Bank's World Development Indicators (WDI).
 
-| Variable | Description |
+### Dataset Characteristics
+
+| Component | Description |
 |---|---|
-| `private_credit_gdp` | Domestic credit to private sector (% of GDP) |
-| `central_gov_debt_gdp` | Central-government debt measure |
-| `interest_payments_expense` | Government interest-payment measure |
-| `gdp_growth` | GDP growth |
-| `inflation` | Inflation |
-| `tax_revenue_gdp` | Tax revenue (% of GDP) |
+| Geographic coverage | Sub-Saharan Africa |
+| Study period | 2000–2023 |
+| Unit of observation | Country-year |
+| Data structure | Panel dataset |
+| Primary outcome | Private-sector credit (% of GDP) |
+| Main explanatory variables | Public debt and interest-payment burden |
+| Control variables | GDP growth, inflation, government consumption, trade openness |
 
-Exact indicator definitions, units, and coverage are documented using the corresponding source metadata.
+### Data Source
 
----
+- [World Bank — World Development Indicators](https://databank.worldbank.org/source/world-development-indicators)
 
-## 4. Econometric Methodology
+The data preparation process includes:
 
-The principal empirical framework is a two-way fixed-effects panel regression:
-
-$$
-Credit_{it} = \beta_1 Fiscal_{it} + \gamma' X_{it} + \alpha_i + \lambda_t + \varepsilon_{it}
-$$
-
-Where:
-
-- $Credit_{it}$ — Domestic private-sector credit.
-- $Fiscal_{it}$ — Public-debt or interest-payment measure.
-- $X_{it}$ — Macroeconomic control variables.
-- $\alpha_i$ — Country fixed effects.
-- $\lambda_t$ — Year fixed effects.
-- $\varepsilon_{it}$ — Error term.
-
-### Estimation and Validation
-
-- Two-way fixed-effects estimation using `statsmodels`.
-- Country-clustered standard errors where specified.
-- Alternative model specifications and sample-sensitivity analysis.
-- Independent coefficient verification using `numpy.linalg.lstsq`.
-- Data-quality, missingness, and sample-composition diagnostics.
-
-The independent least-squares procedure checks numerical coefficient reproduction. It does not independently establish causal validity or verify statistical inference.
+- Data acquisition and integration.
+- Country identification and mapping.
+- Missing-data and coverage assessment.
+- Duplicate observation checks.
+- Panel construction and validation.
+- Analytical sample preparation.
 
 ---
 
-## 5. Repository Structure
+## 4. Empirical Methodology
 
-```
-Yale_Public_Finance_Research/
+The project employs panel-data econometric methods to examine the conditional relationships between fiscal indicators and private-sector credit.
+
+### Model A: Public Debt
+
+Examines the relationship between public debt and private-sector credit, controlling for relevant economic characteristics and fixed effects.
+
+### Model B: Government Interest-Payment Burden
+
+Examines the association between government interest-payment obligations and private-sector credit.
+
+### Model C: Joint Specification
+
+Includes public debt and interest-payment burden jointly to examine their conditional associations with private-sector credit.
+
+### Econometric Techniques
+
+- Two-Way Fixed Effects (TWFE).
+- Country fixed effects.
+- Year fixed effects.
+- Country-clustered standard errors.
+- Alternative model specifications.
+- Robustness and sensitivity analysis.
+- Independent coefficient verification using NumPy linear algebra.
+
+The baseline econometric implementation uses Python and Statsmodels. Independent coefficient verification is conducted using `numpy.linalg.lstsq`.
+
+**Interpretation:** The estimated coefficients represent conditional associations. The observational panel design does not, by itself, establish causal effects.
+
+---
+
+## 5. Research Portfolio Showcase
+
+The following materials provide direct access to my academic writing, computational implementation, and empirical research outputs.
+
+### A. Research Writing Sample
+
+**Public Debt and Private-Sector Credit in Sub-Saharan Africa: An Empirical Panel Data Analysis**
+
+The writing sample presents:
+
+- Research motivation and background.
+- Relevant academic literature.
+- Research questions and hypotheses.
+- Data sources and variable definitions.
+- Empirical methodology.
+- Econometric results and interpretation.
+- Robustness and sensitivity analysis.
+- Research limitations and conclusions.
+- Academic references.
+
+**[VIEW RESEARCH WRITING SAMPLE (PDF)](docs/Yale_Public_Finance_Writing_Sample.pdf)**
+
+### B. Python Coding Sample
+
+**Reproducible Empirical Research and Econometric Analysis**
+
+The Jupyter Notebook demonstrates the computational implementation of the research project, including:
+
+- Data acquisition and preparation.
+- Exploratory data analysis.
+- Data quality and coverage diagnostics.
+- Panel-data construction.
+- Two-Way Fixed Effects estimation.
+- Clustered standard errors.
+- Alternative specifications.
+- Robustness analysis.
+- Independent coefficient verification.
+- Automated tables, figures, and documentation.
+
+**[VIEW PYTHON CODING SAMPLE (JUPYTER NOTEBOOK)](notebooks/Yale_PreDoctoral_Python_Coding_Sample.ipynb)**
+
+### C. Empirical Research Outputs
+
+The project generates supporting analytical materials, including:
+
+- Regression result tables.
+- Data coverage and quality diagnostics.
+- Econometric figures and visualizations.
+- Robustness analysis results.
+- Independent verification outputs.
+- Model summaries.
+- Reproducibility log in JSON format.
+
+**[EXPLORE RESEARCH OUTPUTS](outputs/)**
+
+---
+
+## 6. Reproducibility and Research Workflow
+
+The project follows a structured computational workflow designed to support transparency and reproducibility.
+
+| Stage | Research Activity |
+|---|---|
+| 1 | Data acquisition |
+| 2 | Data cleaning and preparation |
+| 3 | Data quality assessment |
+| 4 | Panel construction and validation |
+| 5 | Exploratory data analysis |
+| 6 | Baseline econometric estimation |
+| 7 | Alternative model specifications |
+| 8 | Robustness and sensitivity analysis |
+| 9 | Independent coefficient verification |
+| 10 | Research documentation and output generation |
+
+The project uses structured source code, Jupyter notebooks, CSV tables, PNG figures, and JSON documentation.
+
+---
+
+## 7. Technology Stack
+
+| Category | Technologies |
+|---|---|
+| Programming | Python |
+| Data Manipulation | Pandas, NumPy |
+| Econometric Estimation | Statsmodels |
+| Numerical Verification | NumPy Linear Algebra |
+| Statistical Computing | SciPy |
+| Visualization | Matplotlib |
+| Research Environment | Jupyter Notebook, JupyterLab |
+| Documentation | Markdown, JSON, CSV |
+| Version Control | Git, GitHub |
+
+---
+
+## 8. Repository Structure
+
+```text
+yale-public-finance-research/
 │
 ├── README.md
-├── requirements.txt
-├── main.py
 │
-├── config/
+├── docs/
+│   └── Yale_Public_Finance_Writing_Sample.pdf
+│
+├── notebooks/
+│   └── Yale_PreDoctoral_Python_Coding_Sample.ipynb
+│
 ├── src/
+│   └── research modules and analytical scripts
 │
 ├── data/
 │   ├── raw/
 │   └── processed/
 │
-├── notebooks/
-│   └── Yale_PreDoctoral_Python_Coding_Sample.ipynb
-│
 ├── outputs/
-│   ├── figures/
 │   ├── tables/
-│   ├── diagnostics/
-│   └── logs/
+│   ├── figures/
+│   ├── model_summaries.txt
+│   └── run_log.json
 │
-└── docs/
-    └── research_writing_sample.pdf
+├── requirements.txt
+│
+└── LICENSE
 ```
 
-> **Note:** This is the intended project structure. The final repository should list only files and folders that have actually been created.
+---
+
+## 9. Research Limitations
+
+The empirical analysis recognizes several important methodological considerations:
+
+- Uneven data availability across countries and years.
+- Missing observations in important fiscal and financial indicators.
+- Differences in country-specific economic structures.
+- Potential endogeneity and reverse causality.
+- Sensitivity to estimation sample composition.
+- Dependence of results on model specifications.
+
+These considerations are taken into account when interpreting the estimates and discussing the implications of the findings.
+
+In particular, fixed-effects estimation alone does not resolve all potential endogeneity concerns.
 
 ---
 
-## 6. Technology Stack
+## 10. Research Interests
 
-- **Language:** Python
-- **Data manipulation:** pandas, NumPy
-- **Econometrics:** statsmodels
-- **Visualization:** Matplotlib
-- **Interactive environment:** Jupyter Notebook / JupyterLab
-- **Version control:** Git and GitHub
-- **Data source:** World Bank WDI
+My broader academic and professional research interests include:
 
----
-
-## 7. Reproducibility
-
-### Install dependencies
-
-```bash
-python -m pip install -r requirements.txt
-```
-
-### Notebook-based implementation
-
-```bash
-jupyter lab
-```
-
-Open the research notebook in the `notebooks/` directory and execute the analysis sequentially.
-
-### Script-based implementation
-
-```bash
-python main.py
-```
-
-All tables, figures, diagnostics, and a machine-readable run log are written to `outputs/`.
-
-The final repository should include the actual environment requirements and instructions for obtaining the source data.
+- Public Finance and Fiscal Policy.
+- Financial Regulation and Financial Development.
+- Public Debt and Domestic Credit Markets.
+- Development Economics.
+- Applied Econometrics and Panel Data.
+- Financial Institutions and Economic Growth.
+- Quantitative Research and Statistical Computing.
 
 ---
 
-## 8. Research Limitations
+## 11. About the Researcher
 
-The analysis recognizes several empirical limitations:
+### Solomon Dejenie
 
-- **Uneven data availability.** Public-finance indicators are reported inconsistently across countries and years. Central-government debt, in particular, has very low coverage in the initial panel.
-- **Sample composition differences.** Estimation samples differ across model specifications, limiting direct comparison of coefficients.
-- **Small number of clusters.** Conventional cluster-robust inference may be unreliable when the number of country clusters is small.
-- **Endogeneity and reverse causality.** Government borrowing and private-sector credit may influence one another; the analysis does not implement a causal identification strategy.
-- **Definitional inconsistencies.** Fiscal-indicator definitions and reporting practices differ across countries.
+I am a Computer Science and Data Analytics professional with over eight years of experience in computer science instruction, programming, applied statistics, and technical mentoring.
 
-The findings should therefore be interpreted as **conditional empirical associations** rather than established causal effects.
+My academic background includes:
 
----
+- Bachelor of Science in Computer Science — Addis Ababa University.
+- Diploma of Computer Science — RMIT University.
+- Foundation of Financial Engineering (FFE) — WorldQuant University.
+- Master of Science in Financial Engineering (MScFE) — WorldQuant University (Candidate).
 
-## 9. Academic Contribution
+My research interests combine computational methods, econometrics, financial engineering, and empirical economic research.
 
-This project demonstrates practical research capabilities in:
-
-- Applied public-finance research.
-- International macroeconomic panel-data analysis.
-- Econometric modeling and statistical inference.
-- Reproducible Python-based research.
-- Data validation and missing-data diagnostics.
-- Independent computational verification.
-- Research documentation and empirical interpretation.
+I am particularly interested in applying quantitative and empirical methods to questions involving public finance, financial regulation, and economic development.
 
 ---
 
-## 10. References
+## 12. Professional Profiles and Contact
 
-Cameron, A. C., & Miller, D. L. (2015). A practitioner's guide to cluster-robust inference. *Journal of Human Resources, 50*(2), 317–372. https://doi.org/10.3368/jhr.50.2.317
-
-Colak, G., Habimana, O., & Korkeamäki, T. (2025). The effects of government debt on corporate borrowing in developing economies: Evidence from Africa. *Journal of International Business Studies, 56*, 874–900. https://doi.org/10.1057/s41267-025-00791-1
-
-Mbate, M. (2013). Domestic debt, private sector credit and economic growth in Sub-Saharan Africa. *African Development Review, 25*(4), 434–446. https://doi.org/10.1111/1467-8268.12040
-
-World Bank. (2026). World Development Indicators. World Bank DataBank. https://databank.worldbank.org/source/world-development-indicators
-
-World Bank. (2026). World Bank Indicators API documentation. https://datahelpdesk.worldbank.org/knowledgebase/articles/889392-about-the-indicators-api-documentation
+| Platform | Link |
+|---|---|
+| GitHub | [Solomon Dejenie](https://github.com/solomon-dejenie) |
+| LinkedIn | [Professional Profile](https://www.linkedin.com/in/solomon-dejenie/) |
+| Credly | [Financial Engineering Credential](https://www.credly.com/badges/0255460d-39cd-4577-9716-aaca8fd392f2/public_url) |
+| Email | [soldm7@yahoo.com](mailto:soldm7@yahoo.com) |
 
 ---
 
-## 11. Researcher
+## 13. Research Portfolio Statement
 
-**Solomon Dejenie**
-MScFE Candidate | Foundations of Financial Engineering (WQU)
-Computer Science and Data Instructor | Econometrics and Data Analysis
-
-- **GitHub:** [github.com/solomon-dejenie](https://github.com/solomon-dejenie)
-- **LinkedIn:** [linkedin.com/in/solomon-dejenie](https://www.linkedin.com/in/solomon-dejenie/)
+> My objective is to contribute to rigorous empirical research through computational methods, econometric analysis, and transparent, reproducible research practices. This project reflects my interest in understanding the relationship between public financial policy, financial development, and private-sector economic activity.
 
 ---
 
-> **Disclaimer:** This repository is an independent academic research and coding sample. It does not represent an official Yale University project, endorsement, or affiliation.
+**Research Portfolio | Solomon Dejenie | Public Finance & Financial Regulation**
