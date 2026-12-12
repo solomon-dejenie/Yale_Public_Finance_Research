@@ -6,6 +6,7 @@
 **Yale Tobin Pre-Doctoral Fellowship | Research Portfolio**
 
 **Research Area:** Public Finance and Financial Regulation
+**Presented By:** Solomon Dejenie
 
 ---
 
